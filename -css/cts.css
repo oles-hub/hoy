@@ -1,0 +1,19 @@
+#header{margin-top: -8px; position: fixed; background: #fff; z-index: 1000;}
+
+td.border-less {border-bottom: 1px dotted #000000; border-left: 0px dotted #FFFFFF}
+td.border-no {border: 0px dotted #FFFFFF}
+td.border-yes {border: 1px solid #000000}
+
+td.cell_1 {border-bottom: 1px dotted #000000; vertical-align: top; text-align: right; width: 41}
+td.cell_2 {border-bottom: 1px dotted #000000; border-left: 1px dotted #000000; vertical-align: top; text-align: left; width: 250}
+td.cell_3 {border-bottom: 1px dotted #000000; border-left: 1px dotted #000000; vertical-align: top; text-align: center; width: 94}
+td.cell_4 {border-bottom: 1px dotted #000000; border-left: 1px dotted #000000; vertical-align: top; text-align: center; width: 40}
+td.cell_5 {border-bottom: 1px dotted #000000; border-left: 1px dotted #000000; vertical-align: top; text-align: left; width: 604; max-width: 604; word-wrap: break-word}
+td.cell_5OLD {border-bottom: 1px dotted #000000; border-left: 1px dotted #000000; vertical-align: top; text-align: left; width: 604}
+
+td.border_br {border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-right: 1px solid #000000; text-align: center}
+
+.parent1 {
+    margin-top: 130px; /* Отступы вокруг элемента */
+    background: #fd0; /* Цвет фона */
+}
